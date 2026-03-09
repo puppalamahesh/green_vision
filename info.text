@@ -1,0 +1,9 @@
+** Why setup.py is important ?
+Package your ML project -> easily reuse and install your code any where using pip install, using the setup.
+Define dependencies -
+API entry points.
+enable the collabrations.
+can create the version control modules.
+
+
+setupTools - python library, it helps u to pactage, distribute and install python projects.
